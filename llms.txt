@@ -26,10 +26,9 @@
 - [Home insurance Bel Air MD homeowners can understand](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/home-insurance-bel-air-md/): Home insurance Bel Air MD guidance for your property and belongings. Contact Wessel Insurance Services Inc in Bel Air to discuss coverage today.
 - [Business insurance Bel Air MD for local companies](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/business-insurance-bel-air-md/): Business insurance Bel Air MD guidance for your company from a local independent agency. Compare options with Wessel Insurance Services Inc. Call today.
 - [Insurance agent near me Bel Air for local guidance](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/insurance-agent-near-me-bel-air/): Insurance agent near me Bel Air for clear help comparing coverage options. Get local guidance from Wessel Insurance Services Inc, call today.
-- [Local insurance agency Bel Air | Wessel Insurance](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/local-insurance-agency-bel-air/): Local insurance agency Bel Air guidance for auto, home, business and life coverage in Harford County. Call Wessel Insurance Services Inc.
-- [Independent insurance agency in bel air for coverage choices](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/independent-insurance-agency-in-bel-air/): Independent insurance agency in Bel Air help comparing coverage for home, car, business or family. Contact Wessel Insurance Services Inc today.
-- [Best Independent Insurance Agency for Bel Air Customers](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/best-independent-insurance-agency/): Find personalized auto, home, business, and life coverage options with the best independent insurance agency serving Bel Air, MD. Call to discuss your needs.
-- [Bel Air Independent Insurance Agency for Local Coverage](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/bel-air-independent-insurance-agency/): Talk through auto, home, business, and life insurance choices with a Bel Air independent insurance agency. Call Wessel Insurance Services Inc for guidance.
+
+## Newsroom
+- [Bel Air Insurance Shoppers Get a New Guide and Podcast from Wessel](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/news/2026-12-22-bel-air-insurance-shoppers-get-a-new-guide-and/): Wessel Insurance Services Inc has published a guide and podcast for Bel Air area residents exploring local insurance agents and coverage. (2026-12-22)
 
 ## Pages
 - [Independent Insurance Agency in Bel Air, Maryland](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/): Talk with a local independent agency about auto, home, business, and life coverage for your needs in Bel Air. Call +1443-499-2100.
@@ -38,3 +37,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/news/rss.xml)
+- [Main resource site](https://wessel-insurance-services-inc.localwebsites.chatgpt.site/)

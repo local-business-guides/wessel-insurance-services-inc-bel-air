@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/sitemap.xml
+Sitemap: https://local-business-guides.github.io/wessel-insurance-services-inc-bel-air/news-sitemap.xml
